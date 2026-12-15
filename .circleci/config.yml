@@ -33,7 +33,7 @@ jobs:
       - run: |
           export NPM_ID_TOKEN=$(circleci run oidc get --claims '{"aud": "npm:registry.npmjs.org"}')
           cd packages/react-native-webview
-          npm publish --access public --tag alpha
+          npm publish --access public
 
 workflows:
   version: 2

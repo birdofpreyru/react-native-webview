@@ -13,21 +13,6 @@
     "url": "https://github.com/birdofpreyru/react-native-webview.git",
     "directory": "packages/react-native-webview"
   },
-  "files": [
-    "android/src",
-    "android/build.gradle",
-    "android/gradle.properties",
-    "apple",
-    "ios",
-    "macos",
-    "windows",
-    "lib",
-    "src",
-    "index.js",
-    "index.d.ts",
-    "react-native-webview.podspec",
-    "react-native.config.js"
-  ],
   "main": "index.js",
   "typings": "index.d.ts",
   "react-native": "src/index.ts",
