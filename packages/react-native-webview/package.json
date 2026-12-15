@@ -67,5 +67,8 @@
   "rn-docs": {
     "title": "Webview",
     "type": "Component"
+  },
+  "swiftpmConfig": {
+    "name": "react-native-webview"
   }
 }
