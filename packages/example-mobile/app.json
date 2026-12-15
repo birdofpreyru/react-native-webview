@@ -1,0 +1,14 @@
+{
+  "name": "ReactNativeWebviewExample",
+  "displayName": "ReactNativeWebviewExample",
+  "components": [
+    {
+      "appKey": "ReactNativeWebviewExample",
+      "displayName": "ReactNativeWebviewExample"
+    }
+  ],
+  "resources": {
+    "android": ["dist/res", "dist/main.android.jsbundle"],
+    "ios": ["dist/assets", "dist/main.ios.jsbundle"]
+  }
+}
