@@ -6,21 +6,20 @@
     "start": "react-native start",
     "android": "react-native run-android",
     "ios": "react-native run-ios",
+    "ios:clear-prebuild-caches": "rm -rf $HOME/Library/Caches/ReactNative",
     "bundle:android": "react-native bundle --platform android --dev false --entry-file index.js --bundle-output dist/main.android.jsbundle --assets-dest dist/res",
     "bundle:ios": "react-native bundle --platform ios --dev false --entry-file index.js --bundle-output dist/main.ios.jsbundle --assets-dest dist/assets"
   },
   "dependencies": {
     "react": "19.3.1",
-    "react-native": "0.88.1",
-    "react-native-safe-area-context": "^5.11.0"
+    "react-native": "0.89.1",
+    "react-native-safe-area-context": "^5.11.1"
   },
   "devDependencies": {
-    "@react-native-community/cli": "20.2.0",
-    "@react-native-community/cli-platform-android": "20.2.0",
-    "@react-native-community/cli-platform-ios": "20.2.0",
-    "@react-native/babel-preset": "0.88.1",
-    "@react-native/metro-config": "0.88.1",
-    "@rnx-kit/metro-config": "2.2.6",
-    "react-native-test-app": "5.4.15"
+    "@react-native-community/cli": "21.1.2",
+    "@react-native/babel-preset": "0.89.1",
+    "@react-native/community-cli-plugin": "0.89.1",
+    "@react-native/metro-config": "0.89.1",
+    "react-native-test-app": "5.4.17"
   }
 }
