@@ -15,7 +15,9 @@ selected fixes and PRs (the upstream maintainers just ignore all 3rd party
 issues and PRs, and have a bad habit of just closing down unresolved issues
 and open PRs after some time).
 
-[![Sponsor](https://raw.githubusercontent.com/birdofpreyru/react-native-webview/master/.README/sponsor.svg)](https://github.com/sponsors/birdofpreyru)
+[![Sponsor via GitHub](https://raw.githubusercontent.com/birdofpreyru/react-native-webview/master/.README/sponsor-github.svg)](https://github.com/sponsors/birdofpreyru)
+&zwnj; &zwnj; &zwnj;
+[![Contribute via Stripe](https://raw.githubusercontent.com/birdofpreyru/react-native-webview/master/.README/contribute-stripe.svg)](http://dr.pogodin.studio/__api__/pay/react-native-webview-financial-contribution)
 
 ### Sponsored By
 <table>
