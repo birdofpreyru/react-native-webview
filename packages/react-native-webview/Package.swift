@@ -10,7 +10,7 @@ import PackageDescription
 // react-native-safe-area-context. They do not resolve in a bare clone.
 let package = Package(
     name: "react-native-webview",
-    platforms: [.iOS("15.1")],
+    platforms: [.iOS("15.1"),.macCatalyst("13.0")],
     products: [
         .library(name: "react-native-webview", targets: ["react-native-webview"]),
     ],
