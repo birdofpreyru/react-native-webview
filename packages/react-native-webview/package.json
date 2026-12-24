@@ -1,12 +1,22 @@
 {
   "name": "@dr.pogodin/react-native-webview",
-  "version": "17.1.0",
+  "version": "17.2.0",
   "description": "React Native WebView component for iOS, Android, macOS, and Windows",
   "homepage": "https://github.com/birdofpreyru/react-native-webview#readme",
   "license": "MIT",
   "author": "Jamon Holmgren <jamon@infinite.red>",
   "contributors": [
     "Thibault Malbranche <malbranche.thibault@gmail.com>"
+  ],
+  "funding": [
+    {
+      "type": "github",
+      "url": "https://github.com/sponsors/birdofpreyru"
+    },
+    {
+      "type": "individual",
+      "url": "http://dr.pogodin.studio/__api__/pay/react-native-webview-financial-contribution"
+    }
   ],
   "repository": {
     "type": "git",

@@ -15,7 +15,9 @@ selected fixes and PRs (the upstream maintainers just ignore all 3rd party
 issues and PRs, and have a bad habit of just closing down unresolved issues
 and open PRs after some time).
 
-[![Sponsor](https://raw.githubusercontent.com/birdofpreyru/react-native-webview/master/.README/sponsor.svg)](https://github.com/sponsors/birdofpreyru)
+[![Sponsor via GitHub](https://raw.githubusercontent.com/birdofpreyru/react-native-webview/master/.README/sponsor-github.svg)](https://github.com/sponsors/birdofpreyru)
+&zwnj; &zwnj; &zwnj;
+[![Contribute via Stripe](https://raw.githubusercontent.com/birdofpreyru/react-native-webview/master/.README/contribute-stripe.svg)](http://dr.pogodin.studio/__api__/pay/react-native-webview-financial-contribution)
 
 ### Sponsored By
 <table>
@@ -115,6 +117,8 @@ This project is compatible with [expo](https://docs.expo.dev/versions/latest/sdk
 ### Getting Started
 
 Read our [Getting Started Guide](https://github.com/birdofpreyru/react-native-webview/tree/master/docs/Getting-Started.md). If any step seems unclear, please create a pull request.
+
+**Swift Package Manager:** iOS apps using React Native's SwiftPM mode (`npx react-native spm`) are supported from React Native 0.88. CocoaPods remains supported and unchanged.
 
 ### Versioning
 
